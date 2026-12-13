@@ -1,0 +1,7 @@
+{
+  "name": "canteen-billing-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js Fundamentals assignment - canteen billing system",
+  "scripts": { "start": "node server.js", "test": "node --test" }
+}
